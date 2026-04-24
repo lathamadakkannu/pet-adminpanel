@@ -1,0 +1,206 @@
+.LoginContainer {
+  display: flex;
+  height: 100vh;
+
+  .login-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primary-color);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+
+    .login-h2 {
+      margin: 20px 0;
+      color: var(  --text-color);
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      width: 50%;
+
+      .login-input {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+      }
+
+      label {
+        margin-bottom: 15px;
+        font-size: 16px;
+        color: var(  --text-color);
+      }
+
+      input {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border: 1px solid var(--color-border);
+        border-radius: 4px;
+        background-color:  (--text-color);
+        font-size: 16px;
+        transition: border-color 0.3s ease, box-shadow 0.3s ease;
+
+        &.input-error {
+          border-color: var(--color-error);
+          box-shadow: 0 0 5px var(--color-error-shadow);
+          animation: shake 0.3s ease;
+        }
+
+        &:focus {
+          border-color: var(--color-primary);
+          outline: none;
+        }
+      }
+
+      .password-container {
+        position: relative;
+
+        input {
+          padding-right: 40px;
+
+          &.input-error {
+            border-color: var(--color-error);
+            box-shadow: 0 0 5px var(--color-error-shadow);
+            animation: shake 0.3s ease;
+          }
+        }
+
+        span {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          position: absolute;
+          top: 50%;
+          right: 10px;
+          transform: translateY(-50%);
+          cursor: pointer;
+          color: var(--color-primary);
+        }
+      }
+
+      .forgot-password {
+        color: var(--color-forgot-password);
+        font-size: 12px;
+        cursor: pointer;
+        text-align: right;
+      }
+
+      .error-message {
+        font-size: 14px;
+        font-family: 'Roboto', sans-serif;
+        font-weight: bold;
+        color: var(--color-error);
+        font-style: italic;
+        letter-spacing: 2px;
+        opacity: 1;
+        transform: translateY(20px);
+        transition: opacity 0.5s ease, transform 0.5s ease;
+      }
+
+      .show-error .error-message {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      button {
+        padding: 10px;
+        background-color: var(--text-color);
+        color: var(--color-button-text);
+        border: none;
+        border-radius: 4px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+        margin-top: 8px;
+      }
+
+      p {
+        text-align: start;
+        margin-bottom: 10px;
+      }
+    }
+  }
+
+  .image-side {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    .logo-head {
+      height: 30%;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      padding-top: 30px;
+
+      .head-logo {
+        border-radius: 10px;
+        width: 30%;
+        height: 150px;
+        object-fit: cover;
+      }
+    }
+
+    .logo-body {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      .body-logo {
+        border-radius: 10px;
+        width: 40%;
+      }
+    }
+
+  }
+}
+
+// Media Queries
+@media screen and (max-width: 767px) {
+  .LoginContainer {
+    flex-direction: column;
+
+    .login-form {
+      width: 100%;
+
+      form {
+        width: 100%;
+      }
+    }
+
+    .image-side {
+      display: none;
+    }
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+
+  .image-side {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+  }
+}
+
+@media screen and (min-width: 1025px) and (max-width: 1444px) {
+  .image-side {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+}
+

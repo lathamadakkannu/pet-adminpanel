@@ -1,0 +1,135 @@
+.dashboard {
+  padding: 20px;
+
+  h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .dashboard-container {
+    display: flex;
+    justify-content: space-between;
+
+    .container-1 {
+      width: 100%;
+
+      .stats-cards {
+        display: flex;
+        justify-content: space-between;
+        //margin-bottom: 2rem;
+
+        @media (max-width: 768px) {
+          flex-wrap: wrap;
+          gap: 1rem;
+        }
+
+        .stats-card {
+          background-color: #ffffff;
+          border-radius: 10px;
+          padding: 10px;
+          text-align: center;
+          width: 19%;
+          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+          @media (max-width: 768px) {
+            width: 48%;
+          }
+
+          @media (max-width: 500px) {
+            width: 100%;
+          }
+
+          h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+          }
+
+          p {
+            font-size: 28px;
+            font-weight: bold;
+            margin: 0;
+          }
+        }
+      }
+
+      .reports {
+        display: flex;
+        gap: 20px;
+        margin-bottom: 5px;
+        margin-top: 25px;
+        flex-wrap: wrap;
+
+        .revenue-comparison {
+          width: calc(50% - 10px);
+          height: 500px;
+          justify-content: center;
+          align-items: center;
+          background-color: #fff;
+          border-radius: 10px;
+          padding: 0px;
+          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+          @media (max-width: 768px) {
+            width: calc(50% - 20px);
+          }
+
+          @media (max-width: 500px) {
+            width: 100%;
+          }
+          
+          .revenue-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            width: 100%;
+           
+            
+            h3{
+              margin: 20px;
+            }
+
+            .Pie-chart-container {
+             margin:0px 20px 10px;
+
+              .pie-container{
+                .pie-chart-wrapper{
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+                  width: 100%;
+                  height: 60%;
+                }
+              }
+
+              .pie-table{
+                width: 100%;
+
+                
+              }
+
+           
+              .Pie-chart-head {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+
+                @media (max-width: 500px) {
+                  justify-content: center;
+                
+                }
+
+                select{
+                  padding: 3px;
+                }
+              }
+
+            
+            }
+          }
+
+
+        }
+      }
+    }
+  }
+}

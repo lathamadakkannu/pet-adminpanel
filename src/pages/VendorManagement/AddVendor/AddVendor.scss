@@ -1,0 +1,170 @@
+.addveterinarian-page {
+    padding: 20px;
+
+    .addveterinarian-container {
+        background-color: #fff;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+        .addveterinarian-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            h2 {
+                font-weight: 700;
+            }
+
+            .btns {
+                display: flex;
+                align-items: center;
+
+                span {
+                    display: flex;
+                    align-items: center;
+                    cursor: pointer;
+                    padding: 10px 25px;
+                    border-radius: 5px;
+                    color: white;
+                    background-color: var(--btn-background-color);
+                    opacity: 0.6;
+                    transition: 0.3s;
+
+                    &:hover {
+                        opacity: 1;
+                    }
+
+                    p {
+                        color: #FFFFFF;
+                        display: inline;
+                        margin-left: 10px;
+                    }
+                }
+
+
+            }
+        }
+        .content1-form-inputs {
+            width: 100%;
+            .body-content {
+              width: 100%;
+              max-width: 100%;
+              border: 1px solid #ccc;
+              border-radius: 5px;
+              overflow: hidden;
+              padding: 10px;
+              background-color: #f9f9f9;
+          
+              .body-head {
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 10px;
+          
+                .btn-type-container {
+                  display: flex;
+                  align-items: center;
+                  flex-wrap: wrap;
+                  gap: 8px;
+          
+                  .te-icons {
+                    display: flex;
+                    gap: 8px;
+                    flex-wrap: wrap;
+          
+                    .svg-btn-type {
+                      background: none;
+                      border: none;
+                      cursor: pointer;
+                      font-size: 16px;
+                      color: #333;
+                      display: flex;
+                      align-items: center;
+                      padding: 5px;
+                      border-radius: 3px;
+                      transition: background-color 0.3s, color 0.3s;
+          
+                      &:hover {
+                        background-color: #e0e0e0;
+                        color: #000;
+                      }
+          
+                      &.active {
+                        background-color: #007bff;
+                        color: #fff;
+                      }
+          
+                      svg {
+                        margin-right: 5px;
+                      }
+                    }
+          
+                    label {
+                      cursor: pointer;
+          
+                      input {
+                        display: none;
+                      }
+                    }
+                  }
+                }
+              }
+          
+              .body-content-container {
+                .course-overview {
+                  width: 100%;
+                  min-height: 150px;
+                  font-size: 16px;
+                  color: #333;
+                  border-radius: 5px;
+                  overflow: auto;
+                  background-color: #fff;
+                  outline: none;
+                  resize: vertical;
+          
+                  &:focus {
+                    border-color: #007bff;
+                    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+                  }
+                }
+              }
+            }
+          
+            @media (max-width: 768px) {
+              .body-head {
+                flex-direction: column;
+                align-items: flex-start;
+          
+                .btn-type-container {
+                  width: 100%;
+                  .te-icons {
+                    justify-content: center;
+                  }
+                }
+              }
+          
+              .body-content-container .course-overview {
+                font-size: 14px;
+                padding: 8px;
+              }
+            }
+          
+            @media (max-width: 480px) {
+              .body-content {
+                padding: 8px;
+          
+                .body-head .btn-type-container .te-icons .svg-btn-type {
+                  font-size: 14px;
+                  padding: 4px;
+                }
+          
+                .body-content-container .course-overview {
+                  font-size: 13px;
+                  padding: 6px;
+                  min-height: 100px;
+                }
+              }
+            }
+          }
+          
+    }
+}
